@@ -830,6 +830,7 @@ small.style.gap = "3px";
 
     small.innerHTML = `
   ${it.location ? `<div style="color:#00C8FF;"> ${escapeHtml(it.location)}</div>` : ""}
+  <div>${escapeHtml(getDisplayInfoParts(it).idPart)}</div>
   <div>${escapeHtml(getDisplayInfoParts(it).datePart)}</div>
 `;
 
