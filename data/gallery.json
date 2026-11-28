@@ -1253,6 +1253,17 @@
       "date": "26.11.27",
       "desc": "うぅ寒い\n\n俺は森で穫れたラッカテューイを\n捌いて毎日計測している\n\nその後は\n塩と氷漬けにして保存する\n\n随分古いパソコンを使ってるんですねだって？\n\nああ\n1980年製だよ\n\nところで\n君は何年からここに来たんだい\n\nコーヒーでも飲みながら\n君の時代の話も聞かせておくれ",
       "desc_en": "Brrr, it's cold\n\nEvery day, I cut up and measure\nthe Rakkatuy harvested from the forest\n\nThen I preserve the meat\nin salt and ice\n\nWhat's that?You say my computer looks pretty old?\n\nYeah\nIt was made in 1980\n\nBy the way\nWhat year did you come here from?\n\nLet's have some coffee\nand you can tell me about your time"
+    },
+    {
+      "id": "115",
+      "title_en": "Predetermined Anomaly",
+      "title_ja": "予定された異常",
+      "file": "images/115.png",
+      "thumb": "thumbs/115.webp",
+      "location": "旧第3体育館",
+      "date": "26.11.28",
+      "desc": "ここはシミュレーションルーム\n\n外を飛んでいるUFOはただのスクリーン\n雰囲気さ\n\n水と生物と機械を結合させ\n最小限の電力で最大限の演算能力を引き出す\n\nそれが我々の研究だ\n\nジジーッ\nジッジ\n\nああ\nまたショートしそう\n\n半分しか終わってないのに\n\n…\n\nまあいいか\n\nこの世のすべての事象が\nあらかじめ決まっているとすれば\n\n今日演算が終わらないことも\n最初から決まっていたのだ\n\n私のせいではない\n\nあとは上司だけうまく立ち回って\n\n…\n\nいや\n\nうん\n\nもう帰ろう",
+      "desc_en": "This is the simulation room\n\nThose UFOs flying outside are just images on a screen\nFor atmosphere\n\nWe combine water, living organisms, and machines\nTo maximize computing power with minimal electricity\n\nThat's what we study here\n\nBzzzz\nBzz Bzz\n\nAh\nIt's about to short-circuit again\n\nWe're only halfway through\n\n…\n\nOh well\n\nIf everything that happens in this world\nIs predetermined\n\nThen the computation not finishing today\nWas predetermined from the start\n\nIt's not my fault\n\nI just need to handle my boss carefully\n\n…\n\nNo\n\nYeah\n\nLet's go home"
     }
   ]
 }
