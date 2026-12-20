@@ -51,7 +51,6 @@ const UI_TEXT = {
   story: "Story",
   storyOn: "Story ON",
   close: "Close",
-  metaCount: (total) => `Archive: ${total}`,
   loadError: "Failed to load. Please check data/gallery.json."
 };
 
@@ -753,12 +752,7 @@ function initBgm(){
 ========================= */
 
 function render(){
-  if (meta) {
-    meta.textContent =
-      UI_TEXT.metaCount(
-        DATA.length
-      );
-  }
+  if (!grid) return;
 
   if (!grid) return;
 
