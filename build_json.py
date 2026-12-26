@@ -18,7 +18,7 @@ IMAGES_DIR = ROOT / "images"
 THUMBS_DIR = ROOT / "thumbs"
 
 # 本画像の許容拡張子（優先順）
-IMG_EXTS = [".png", ".jpg", ".jpeg", ".webp"]
+IMG_EXTS = [".webp", ".png", ".jpg", ".jpeg"]
 
 # サムネイルの許容拡張子（WebP優先）
 THUMB_EXTS = [".webp", ".jpg", ".jpeg", ".png"]
